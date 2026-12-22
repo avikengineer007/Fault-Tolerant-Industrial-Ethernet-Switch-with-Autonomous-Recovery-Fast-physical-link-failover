@@ -1,0 +1,2 @@
+# Fault-Tolerant-Industrial-Ethernet-Switch-with-Autonomous-Recovery-Fast-physical-link-failover
+Deterministic Python discrete-event simulator for a fault-tolerant industrial Ethernet ring switch (MRP-inspired). Models 1ms LOS &amp; 3.2ms heartbeat failure detection, autonomous ring failover, 500ms flap damping, loop-free restoration, and partition handling, with 8 automated test scenarios measuring host-level outage.
